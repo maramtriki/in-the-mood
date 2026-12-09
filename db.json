@@ -1179,6 +1179,18 @@
       "gouvernorat": "Tunis",
       "ville": "Lac 2",
       "adresse": "Rue du Lac Léman, immeuble 4"
+    },
+    {
+      "nom": "Maram Triki",
+      "email": "maramtriki@gmail.com",
+      "password": "123456789",
+      "tel": "55600622",
+      "gouvernorat": "Manouba",
+      "ville": "moncef bey ",
+      "adresse": "mohamed ben youness",
+      "role": "client",
+      "createdAt": "2026-12-02T18:45:28.390Z",
+      "id": 3
     }
   ],
   "orders": [
@@ -1217,6 +1229,49 @@
         "adresse": "Siège In The Mood"
       },
       "id": 1
+    },
+    {
+      "userId": 3,
+      "numero": "F-972977",
+      "date": "2026-12-02T18:59:32.977Z",
+      "statut": "En attente",
+      "items": [
+        {
+          "label": "3 L · 4 parfums + Toppings + Cornet / contenant",
+          "flavors": [
+            "Banana Nut",
+            "Café Caraïbes",
+            "Chocolat amandes caramélisées salées",
+            "Chocolat croquant beurre salé"
+          ],
+          "toppings": [
+            "Pistache",
+            "Oreo",
+            "Noisettes",
+            "Noix de coco",
+            "Pépites de chocolat",
+            "Fruits frais",
+            "Cerise"
+          ],
+          "container": "Cornet chocolat-noisettes",
+          "prix": 60,
+          "uid": 1796237967851
+        }
+      ],
+      "sousTotal": 60,
+      "frais": 6,
+      "total": 66,
+      "client": {
+        "nom": "Maram Triki",
+        "email": "maramtriki@gmail.com",
+        "tel": "55600622"
+      },
+      "livraison": {
+        "gouvernorat": "Manouba",
+        "ville": "moncef bey ",
+        "adresse": "mohamed ben youness"
+      },
+      "id": 2
     }
   ],
   "reviews": [
